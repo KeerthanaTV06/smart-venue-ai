@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Venue AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <header>
+            <h1>Smart Venue AI 🏟️</h1>
+            <p>Navigate smarter. Skip the crowd.</p>
+        </header>
+
+        <section class="insight-panel">
+            <div class="insight">
+                <span class="icon">🚪</span>
+                <span id="quick-gate">Least crowded: Gate 2</span>
+            </div>
+            <div class="insight">
+                <span class="icon">🍔</span>
+                <span id="quick-food">Fastest food: Food B</span>
+            </div>
+        </section>
+
+        <!-- Dynamic Map View -->
+        <section class="map-panel">
+            <div class="map-legend">
+                <span class="legend-dot green"></span> Fast/Low Crowd 
+                <span class="legend-dot yellow"></span> Med
+                <span class="legend-dot red"></span> Busy
+            </div>
+            <div class="map-grid">
+                <!-- Gates -->
+                <div class="map-node" id="node-Gate1">Gate 1<br><small>--%</small></div>
+                <div class="map-node" id="node-Gate2">Gate 2<br><small>--%</small></div>
+                <div class="map-node" id="node-Gate3">Gate 3<br><small>--%</small></div>
+                <!-- Food Courts -->
+                <div class="map-node" id="node-FoodCourtA">Food A<br><small>--m</small></div>
+                <div class="map-node" id="node-FoodCourtB">Food B<br><small>--m</small></div>
+                <div class="map-node" id="node-FoodCourtC">Food C<br><small>--m</small></div>
+                <!-- Washrooms -->
+                <div class="map-node" id="node-WashroomA">Wash A<br><small>--</small></div>
+                <div class="map-node" id="node-WashroomB">Wash B<br><small>--</small></div>
+                <div class="map-node" id="node-WashroomC">Wash C<br><small>--</small></div>
+            </div>
+        </section>
+
+        <section class="chat-panel" id="chat-panel">
+            <div class="message assistant">
+                Hi! I'm your Smart Venue AI Assistant. Ask me about food, gates, or washrooms!
+            </div>
+        </section>
+
+        <section class="input-section">
+            <input type="text" id="user-input" placeholder="Ask something like: Where should I go for food?" autocomplete="off">
+            <button id="send-btn">Send ➔</button>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
