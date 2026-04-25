@@ -115,7 +115,7 @@ function generateResponse(query) {
 
 // Gemini API Integration - The Primary Brain
 async function getAIResponse(query) {
-    const GEMINI_API_KEY = "AIzaSyDjISa-YR70k4Cp1EtQOwbZ55_yzYZ1GvI"; 
+    const GEMINI_API_KEY = ""; 
     const systemPrompt = `You are a Smart Venue AI Intelligence System guiding attendees through a stadium.
 LIVE CROWD DATA:
 ${JSON.stringify(venueData)}
